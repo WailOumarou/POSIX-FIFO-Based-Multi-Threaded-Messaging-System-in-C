@@ -1,0 +1,21 @@
+services:
+  sohbet-a:
+    build: .
+    container_name: sohbet-a
+    command: ["A"]
+    stdin_open: true
+    tty: true
+    volumes:
+      - fifo_vol:/tmp
+
+  sohbet-b:
+    build: .
+    container_name: sohbet-b
+    command: ["B"]
+    stdin_open: true
+    tty: true
+    volumes:
+      - fifo_vol:/tmp
+
+volumes:
+  fifo_vol:

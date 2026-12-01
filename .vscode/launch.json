@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/wailoumarouabdou/Desktop/UChicago & Stony Brook/Operating Systems/231213124_WA_IL_OUMAROU_ABDOU_Odev1",
+      "program": "/Users/wailoumarouabdou/Desktop/UChicago & Stony Brook/Operating Systems/231213124_WA_IL_OUMAROU_ABDOU_Odev1/build/Debug/outDebug"
+    }
+  ]
+}
